@@ -1,0 +1,50 @@
+.header{
+  text-align: center;
+  background-color: lightgreen;
+  padding: 17px;
+  border: 3px solid green;
+  border-radius: 8px;
+}
+.h11{
+  font-size: 32px;
+}
+.pp{
+  font-size: 23;
+  color: darkgreen;
+}
+.aa{
+  text-decoration: none;
+  color: grey;
+  font-size: 23px;
+  background-color: blue;
+  padding: 9px;
+  border: 3px grey solid;
+  border-radius: 8px;
+  box-shadow: 2px 2px 2px;
+}
+.aa:hover{
+  background-color: darkblue;
+  color: black;
+  border: 2px black solid;
+  
+}
+img{
+  height: 250px;
+  width: 200px;
+  margin-top: 10px;
+}
+.img{
+  display: flex;
+  justify-content: space-between;
+}
+ li{
+  color: darkgreen;
+}
+ol{
+    color: darkgreen;
+}
+.main{
+  background-color: lightgreen;
+  padding: 15px;
+  border-radius: 15px;
+}
